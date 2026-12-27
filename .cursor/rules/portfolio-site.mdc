@@ -8,7 +8,7 @@ alwaysApply: true
 ## Stack
 
 - Static **HTML**, **CSS**, and **vanilla JS** — no frameworks or bundlers unless the user asks.
-- Homepage sections live in `assets/static/partials/` and are merged at runtime via `assets/static/js/include.js`.
+- Homepage sections live in `index.html`. Theme, mobile menu and motion live in `assets/static/js/site.js`, shared with the blog.
 - Primary styles: `assets/static/css/style.css`. Match existing naming: BEM-ish classes (`section`, `site-header`, `.btn`, etc.), CSS variables already in use.
 
 ## SEO and URLs
@@ -32,4 +32,4 @@ alwaysApply: true
 ## Quality bar
 
 - Semantic landmarks (`main`, `header`, `nav`), skip link pattern, sensible `alt` text, buttons/links labeled for screen readers.
-- Prefer editing **partials** or **JSON** over duplicating large HTML blocks across files.
+- Prefer editing **JSON** over duplicating large HTML blocks across files.

@@ -1,50 +1,50 @@
 [
   {
-    "name": "flask-app-fargate",
-    "url": "https://github.com/rolani/flask-app-fargate",
-    "description": "Production-style deployment pattern for running Flask APIs on ECS Fargate with containerized operations and cloud-native scaling.",
-    "category": "Cloud Runtime",
-    "tech": "Python, Flask, AWS ECS, Fargate, Docker",
-    "date": "2024-11-06"
-  },
-  {
     "name": "dask-ecs-lib",
     "url": "https://github.com/rolani/dask-ecs-lib",
-    "description": "Python library to provision Dask clusters on AWS ECS for parallel execution, reducing setup friction for distributed workloads.",
-    "category": "Distributed Compute",
+    "description": "Python library that starts a Dask cluster on AWS ECS, or on your own machine, with one function call and shuts it down when the work is done.",
+    "category": "AI and distributed compute",
     "tech": "Python, Dask, AWS ECS, Fargate",
-    "date": "2024-11-11"
+    "date": "2026-02-25"
   },
   {
-    "name": "pulumi-csharp-infra",
-    "url": "https://github.com/rolani/pulumi-csharp-infra",
-    "description": "Infrastructure-as-code implementation that deploys a C# app stack to AWS EKS with reproducible platform provisioning.",
-    "category": "Infrastructure as Code",
-    "tech": "C#, Pulumi, Kubernetes, AWS EKS",
-    "date": "2023-09-24"
+    "name": "FastEdgeSyncAI",
+    "url": "https://github.com/rolani/FastEdgeSyncAI",
+    "description": "Code and data for my paper on faster synchronization for distributed AI training. It compares four parameter server models on training time and accuracy, implemented in Ray.",
+    "category": "AI and distributed compute",
+    "tech": "Python, Ray, Java",
+    "date": "2023-07-26"
   },
   {
     "name": "terrakube-eks",
     "url": "https://github.com/rolani/terrakube-eks",
-    "description": "Reference setup for running Terrakube on Amazon EKS with infrastructure automation and self-hosted Terraform workflow controls.",
-    "category": "Platform Engineering",
-    "tech": "Kubernetes, AWS EKS, Terraform, Terrakube",
-    "date": "2025-06-11"
+    "description": "Terraform and Helm code that deploys Terrakube on Amazon EKS with NGINX ingress, cert-manager and External DNS.",
+    "category": "Platform",
+    "tech": "Terraform, Helm, AWS EKS",
+    "date": "2026-02-25"
   },
   {
-    "name": "SSOSolution-Keycloak",
-    "url": "https://github.com/rolani/SSOSolution-Keycloak",
-    "description": "Single sign-on integration pattern using Keycloak to unify access control across internal engineering platforms.",
-    "category": "Security",
-    "tech": "Python, Keycloak, IAM",
-    "date": "2023-10-13"
+    "name": "pulumi-csharp-infra",
+    "url": "https://github.com/rolani/pulumi-csharp-infra",
+    "description": "Pulumi project that deploys a C# web UI and API to Amazon EKS, with the workloads in private subnets.",
+    "category": "Platform",
+    "tech": "C#, Pulumi, AWS EKS",
+    "date": "2023-09-21"
+  },
+  {
+    "name": "flask-app-fargate",
+    "url": "https://github.com/rolani/flask-app-fargate",
+    "description": "Sample Flask API deployed to AWS ECS Fargate, with tests run by GitHub Actions.",
+    "category": "Platform",
+    "tech": "Python, Flask, AWS ECS, Docker",
+    "date": "2026-02-25"
   },
   {
     "name": "AirMachine",
     "url": "https://github.com/rolani/AirMachine",
-    "description": "Distributed simulation framework for edge, fog, and cloud deployments in video surveillance scenarios.",
-    "category": "Research Infrastructure",
-    "tech": "Java, Distributed Systems, Edge/Fog Computing",
-    "date": "2018-02-21"
+    "description": "Simulator for cloud, fog and device systems. It models video capture from vehicles using real taxi traces from Rome.",
+    "category": "Research",
+    "tech": "Java, Distributed systems",
+    "date": "2023-10-13"
   }
 ]

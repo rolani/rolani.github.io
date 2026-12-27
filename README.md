@@ -7,19 +7,18 @@ This repository powers `www.richolaniyan.com`, a static personal portfolio and b
 
 The site includes:
 
-- A modular homepage assembled from HTML partials
+- A homepage in a single HTML file
 - A curated projects section loaded from JSON
 - A markdown-managed blog scaffold
 - SEO metadata, `robots.txt`, and sitemap support
 
 ## Structure
 
-- `index.html` - homepage shell and SEO metadata
-- `assets/static/partials/` - reusable homepage sections
+- `index.html` - homepage content and SEO metadata
 - `assets/static/css/style.css` - design system and responsive styles
 - `assets/static/json/repos.json` - curated project entries
-- `assets/static/js/include.js` - partial loader and theme toggle
-- `assets/static/js/repo.js` - project card renderer
+- `assets/static/js/site.js` - theme, mobile menu and motion, shared by all pages
+- `assets/static/js/repo.js` - homepage project cards, filters and latest posts
 - `blog/index.html` - blog listing page
 - `blog/post.html` - single blog post page
 - `assets/static/js/blog.js` - blog list/post renderer
@@ -47,7 +46,8 @@ Guidelines:
 
 - Keep projects sorted by relevance and recency
 - Focus descriptions on impact and outcomes
-- Use ISO date format (`YYYY-MM-DD`)
+- Use ISO date format (`YYYY-MM-DD`). The page replaces it with the last push date from GitHub when it can
+- Each distinct `category` becomes a filter button, so reuse existing ones
 
 ## Managing Blog Posts
 

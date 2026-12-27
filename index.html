@@ -3,40 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Richard Olaniyan | Senior Infrastructure Engineer</title>
+    <title>Richard Olaniyan | Senior AI Infrastructure Engineer</title>
     <meta
       name="description"
-      content="Richard Olaniyan is a Senior Infrastructure Engineer focused on cloud platforms, AI infrastructure, Kubernetes, and reliability engineering."
+      content="Richard Olaniyan is a senior AI infrastructure engineer in Toronto who runs Kubernetes platforms, LLM application infrastructure and GPU training systems on AWS."
     />
     <meta
       name="keywords"
-      content="Richard Olaniyan, Cloud Infrastructure, Platform Engineering, DevOps, Kubernetes, AWS, GCP, AI Infrastructure"
+      content="Richard Olaniyan, AI Infrastructure, ML Infrastructure, LLM Infrastructure, Platform Engineering, Kubernetes, AWS, EKS, Terraform, SRE"
     />
     <meta name="author" content="Richard Olaniyan" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
     <link rel="canonical" href="https://www.richolaniyan.com/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Richard Olaniyan | Senior Infrastructure Engineer" />
+    <meta property="og:title" content="Richard Olaniyan | Senior AI Infrastructure Engineer" />
     <meta
       property="og:description"
-      content="Cloud, AI, and platform infrastructure engineer building reliable, scalable systems."
+      content="Kubernetes platforms, LLM application infrastructure and GPU training systems on AWS."
     />
     <meta property="og:url" content="https://www.richolaniyan.com/" />
     <meta property="og:image" content="https://avatars.githubusercontent.com/u/34588531?v=4" />
     <meta property="og:site_name" content="Richard Olaniyan" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Richard Olaniyan | Senior Infrastructure Engineer" />
+    <meta name="twitter:title" content="Richard Olaniyan | Senior AI Infrastructure Engineer" />
     <meta
       name="twitter:description"
-      content="Cloud, AI, and platform infrastructure engineer building reliable, scalable systems."
+      content="Kubernetes platforms, LLM application infrastructure and GPU training systems on AWS."
     />
     <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/34588531?v=4" />
     <link rel="icon" href="https://avatars.githubusercontent.com/u/34588531?v=4" />
-    <link rel="stylesheet" href="assets/static/css/style.css?v=20260502" />
-    <script defer src="assets/static/js/repo.js?v=20260225"></script>
+    <link rel="stylesheet" href="assets/static/css/style.css?v=20261227" />
+    <script src="assets/static/js/site.js?v=20261227"></script>
+    <script defer src="assets/static/js/repo.js?v=20261227"></script>
     <script
       type="application/ld+json"
-    >{"@context":"https://schema.org","@type":"Person","name":"Richard Olaniyan","url":"https://www.richolaniyan.com/","jobTitle":"Senior Infrastructure Engineer","sameAs":["https://www.linkedin.com/in/richard-olaniyan/","https://github.com/rolani"],"address":{"@type":"PostalAddress","addressLocality":"Toronto","addressCountry":"Canada"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"McGill University"},{"@type":"CollegeOrUniversity","name":"University of Edinburgh"},{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"}]}</script>
+    >{"@context":"https://schema.org","@type":"Person","name":"Richard Olaniyan","url":"https://www.richolaniyan.com/","jobTitle":"Senior AI Infrastructure Engineer","knowsAbout":["AI infrastructure","Kubernetes","AWS","Terraform","LLM application infrastructure","GPU training","Site reliability engineering"],"sameAs":["https://www.linkedin.com/in/richard-olaniyan/","https://github.com/rolani"],"address":{"@type":"PostalAddress","addressLocality":"Toronto","addressCountry":"Canada"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"McGill University"},{"@type":"CollegeOrUniversity","name":"University of Edinburgh"},{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"}]}</script>
     <script
       type="application/ld+json"
     >{"@context":"https://schema.org","@type":"WebSite","name":"Richard Olaniyan","url":"https://www.richolaniyan.com/"}</script>
@@ -55,147 +56,197 @@
     <header class="site-header">
       <div class="container nav-wrap">
         <a class="brand" href="./">Richard Olaniyan, PhD</a>
-        <nav class="site-nav" aria-label="Primary">
-          <a href="#about">About</a>
-          <a href="#expertise">Expertise</a>
-          <a href="#featured-app">App</a>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#featured-app">Apps</a>
           <a href="#projects">Projects</a>
           <a href="#publications">Publications</a>
           <a href="#contact">Contact</a>
           <a href="./blog/index.html">Blog</a>
         </nav>
-        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme">
-          Theme
-        </button>
+        <div class="nav-actions">
+          <button id="theme-toggle" class="theme-toggle" type="button">Theme</button>
+          <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        </div>
       </div>
     </header>
     <main id="main-content" class="site-main">
       <section id="about" class="section hero">
         <div class="container hero-grid">
           <div>
-            <p class="kicker">Senior Infrastructure Engineer | Toronto, Canada</p>
-            <h2>Building Reliable Cloud, Data and AI Infrastructure at Scale</h2>
+            <p class="kicker">Senior AI Infrastructure Engineer | Toronto, Canada</p>
+            <h1>I build and run the infrastructure behind AI products</h1>
             <p class="lead">
-              I design and operate distributed systems across multi-cloud platforms (AWS, GCP, Azure), with deep focus on
-              Kubernetes, observability, automation, and developer platform enablement. I partner
-              with teams to ship faster while improving reliability, disaster recovery, and cost efficiency.
+              At OneVest I lead the Kubernetes project and run the infrastructure for an LLM platform
+              used by about 500 advisors. Before that I built a GPU training platform in Python at
+              SociVolta. I have 6+ years in industry and a PhD in Computer Science from McGill, where I
+              researched distributed systems.
             </p>
-            <div class="badge-row" aria-label="Certifications">
-              <span class="cert-badge">Terraform Associate (003) - Oct 2024</span>
-              <span class="cert-badge">AWS Solutions Architect - Associate - Dec 2022</span>
-              <span class="cert-badge">PSM I - Sep 2021</span>
-              <span class="cert-badge">Azure AI Fundamentals - Jan 2025</span>
-            </div>
             <div class="cta-row">
-              <a
-                class="btn btn-primary"
-                href="assets/static/pdf/richard_olaniyan_resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                >View Resume</a
-              >
+              <a class="btn btn-primary" href="assets/static/pdf/richard_olaniyan_resume.pdf" target="_blank" rel="noopener noreferrer">View resume</a>
               <a class="btn btn-secondary" href="#contact">Get in touch</a>
             </div>
             <ul class="stat-row">
-              <li><strong>8+ years</strong><span>Driving cloud, platform, and reliability engineering outcomes</span></li>
-              <li><strong>PhD + Tech Lead</strong><span>Research depth paired with pragmatic production leadership</span></li>
-              <li><strong>50%</strong><span>Lower MTTR through observability, incident rigor, and automation</span></li>
-              <li><strong>35%</strong><span>Cloud cost reduction while maintaining performance and reliability</span></li>
-              <li><strong>40%</strong><span>Faster provisioning with scalable IaC and platform standards</span></li>
-              <li><strong>Cross-Functional Partner</strong><span>Trusted collaborator across engineering, product, and data teams</span></li>
+              <li><strong data-count>~20</strong><span>EKS clusters across about 10 AWS accounts</span></li>
+              <li><strong data-count>100K+</strong><span>daily users on the platform</span></li>
+              <li><strong data-count>~500</strong><span>advisors on the LLM platform I run infrastructure for</span></li>
+              <li><strong data-count>80%+</strong><span>less model training time with a GPU platform I built</span></li>
+              <li><strong data-count>50%</strong><span>lower time to recovery after incidents</span></li>
+              <li><strong data-count>35%</strong><span>lower compute cost through autoscaling</span></li>
             </ul>
           </div>
-          <aside class="profile-card" aria-label="Profile highlights">
-            <img
-              class="avatar"
-              src="https://avatars.githubusercontent.com/u/34588531?v=4"
-              alt="Richard Olaniyan portrait"
-              loading="lazy"
-            />
-            <h2>Focus Areas</h2>
-            <ul>
-              <li>Cloud platforms (AWS, GCP) and multi-account architecture</li>
-              <li>Kubernetes operations, autoscaling, and workload reliability</li>
-              <li>AI/ML infrastructure, data platforms, and observability</li>
-              <li>Terraform, GitOps, CI/CD, and incident response engineering</li>
-            </ul>
+          <aside class="profile-card" aria-label="Profile">
+            <img class="avatar" src="https://avatars.githubusercontent.com/u/34588531?v=4" alt="Richard Olaniyan" width="88" height="88" />
             <h2>Education</h2>
             <ul>
-              <li>PhD, Computer Science - McGill University</li>
-              <li>MSc, Computer Science - University of Edinburgh</li>
-              <li>BSc, Computer Engineering - Obafemi Awolowo University</li>
+              <li>PhD, Computer Science, McGill University</li>
+              <li>MSc, Computer Science, University of Edinburgh</li>
+              <li>BSc, Computer Engineering, Obafemi Awolowo University</li>
             </ul>
-            <h2>Hobbies</h2>
+            <h2>Certifications</h2>
+            <ul>
+              <li>Azure AI Fundamentals, Jan 2025</li>
+              <li>Professional Scrum Master I, Sep 2021</li>
+            </ul>
+            <h2>Outside work</h2>
             <ul>
               <li>Sports and fitness</li>
               <li>Reading and history</li>
-              <li>Travel and technology exploration</li>
+              <li>Travel and new technology</li>
             </ul>
             <div class="social-row">
-              <a
-                href="https://www.linkedin.com/in/richard-olaniyan/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >LinkedIn</a
-              >
-              <a href="https://github.com/rolani" target="_blank" rel="noopener noreferrer"
-                >GitHub</a
-              >
+              <a href="https://www.linkedin.com/in/richard-olaniyan/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://github.com/rolani" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
           </aside>
         </div>
       </section>
 
-      <section id="expertise" class="section">
+      <section id="work" class="section">
         <div class="container">
-          <h2>What I Do</h2>
-          <p class="section-intro">
-            I help teams design, scale, and run mission-critical infrastructure for software and AI
-            workloads.
-          </p>
-          <div class="card-grid">
+          <h2>AI infrastructure work</h2>
+          <div class="card-grid two-up">
             <article class="card">
-              <h3>Platform & Cloud Architecture</h3>
-              <p>
-                Lead architecture decisions for secure, scalable cloud platforms. I build
-                infrastructure foundations with Terraform and Kubernetes that support rapid product
-                delivery.
-              </p>
+              <p class="project-meta">OneVest</p>
+              <h3>LLM application platform</h3>
+              <p>I provisioned the infrastructure for a wealth management platform built on commercial LLMs and moved it from Render to AWS EKS with no downtime. I manage its API keys, rate limits, monitoring and LLM cost.</p>
+              <ul class="chips"><li>AWS EKS</li><li>Terraform</li><li>Commercial LLMs</li></ul>
             </article>
             <article class="card">
-              <h3>Reliability Engineering</h3>
-              <p>
-                Build observability systems with Prometheus, Grafana, and Datadog. Define SLOs,
-                improve incident response, and reduce recovery times with practical automation.
-              </p>
+              <p class="project-meta">OneVest</p>
+              <h3>Kubernetes platform</h3>
+              <p>I designed and built the EKS platform and moved workloads to it from ECS. EKS made it easier to isolate environments and manage several regions and accounts.</p>
+              <ul class="chips"><li>AWS EKS</li><li>Terraform</li><li>Karpenter</li><li>HPA</li></ul>
             </article>
             <article class="card">
-              <h3>AI & Data Infrastructure</h3>
-              <p>
-                Design compute and data platforms for ML workloads, from ETL pipelines to
-                GPU-enabled clusters, balancing performance, cost, and operational reliability.
-              </p>
+              <p class="project-meta">SociVolta</p>
+              <h3>GPU training platform</h3>
+              <p>I built a distributed training platform for models that predict energy usage across North American cities. It cut training time by over 80%.</p>
+              <ul class="chips"><li>Python</li><li>Dask</li><li>AWS ECS</li><li>GPUs</li></ul>
+            </article>
+            <article class="card">
+              <p class="project-meta">Ericsson and McGill</p>
+              <h3>Distributed training research</h3>
+              <p>I developed synchronization methods for distributed AI training that led to a US patent application, and published related work in the IEEE Internet of Things Journal.</p>
+              <ul class="chips"><li>Python</li><li>Ray</li><li>Kubernetes</li><li>Java</li></ul>
             </article>
           </div>
         </div>
       </section>
 
+      <section id="experience" class="section">
+        <div class="container">
+          <h2>Experience</h2>
+          <div class="timeline">
+            <details class="card job" open>
+              <summary><span class="job-title">Senior Platform Engineering Developer</span><span class="project-meta">OneVest, Toronto · Dec 2023 to present</span></summary>
+              <ul>
+                <li>Lead the Kubernetes project and run about 20 EKS clusters across about 10 AWS accounts.</li>
+                <li>Built reusable Terraform modules that cut provisioning time by 40%.</li>
+                <li>Designed autoscaling with HPA and Karpenter that cut compute cost by 35%.</li>
+                <li>Implemented Datadog and Sentry across metrics, logs, traces and alerts, which cut MTTR by 50%.</li>
+                <li>Lead 24x7 on-call and run production Aurora PostgreSQL clusters.</li>
+              </ul>
+            </details>
+            <details class="card job">
+              <summary><span class="job-title">Software Engineer, Cloud Infrastructure</span><span class="project-meta">SociVolta, Montreal · Oct 2021 to Nov 2023</span></summary>
+              <ul>
+                <li>Ran Kubernetes infrastructure for 50+ event-driven microservices, analytics workloads and data pipelines.</li>
+                <li>Built the GPU training platform in Python with Dask on AWS ECS.</li>
+                <li>Built GitOps pipelines with Flux, Helm and Bitbucket that raised deployment velocity by 35%.</li>
+                <li>Automated ETL with Apache Airflow and held 99.9% uptime for data workflows.</li>
+              </ul>
+            </details>
+            <details class="card job">
+              <summary><span class="job-title">Cloud Software Engineer</span><span class="project-meta">Ericsson, Montreal · Apr 2020 to Jul 2021</span></summary>
+              <ul>
+                <li>Scaled Kubernetes edge platforms for 5G workloads and improved real-time processing performance by 30%.</li>
+                <li>Ran benchmarking and capacity planning for GPU-intensive Kubernetes clusters.</li>
+                <li>Led experiments with distributed GPU workloads for machine learning.</li>
+              </ul>
+            </details>
+            <details class="card job">
+              <summary><span class="job-title">Cloud Research Engineer (PhD research)</span><span class="project-meta">McGill University, Montreal · Jan 2016 to Mar 2020</span></summary>
+              <ul>
+                <li>Designed distributed synchronization algorithms that increased IoT data throughput by 30%.</li>
+                <li>Built simulators in Java to test coordination across edge, fog and cloud devices.</li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h2>Skills</h2>
+          <dl class="skills">
+            <div>
+              <dt>AI and ML infrastructure</dt>
+              <dd><ul class="chips"><li>LLM application infrastructure</li><li>LLM rate limits and cost</li><li>GPU workloads</li><li>Distributed training</li><li>Dask</li><li>MLOps</li></ul></dd>
+            </div>
+            <div>
+              <dt>Cloud and Kubernetes</dt>
+              <dd><ul class="chips"><li>AWS</li><li>EKS</li><li>ECS</li><li>Kubernetes</li><li>Karpenter</li><li>Helm</li><li>Docker</li><li>Azure</li></ul></dd>
+            </div>
+            <div>
+              <dt>Infrastructure as code and delivery</dt>
+              <dd><ul class="chips"><li>Terraform</li><li>GitHub Actions</li><li>Flux</li><li>ArgoCD</li><li>Jenkins</li><li>Bitbucket Pipelines</li></ul></dd>
+            </div>
+            <div>
+              <dt>Reliability</dt>
+              <dd><ul class="chips"><li>Datadog</li><li>Prometheus</li><li>Grafana</li><li>OpenTelemetry</li><li>Sentry</li><li>SLIs and SLOs</li><li>On-call</li></ul></dd>
+            </div>
+            <div>
+              <dt>Data</dt>
+              <dd><ul class="chips"><li>PostgreSQL</li><li>Aurora</li><li>Redis</li><li>Airflow</li><li>Trino</li><li>Hive</li><li>MongoDB</li></ul></dd>
+            </div>
+            <div>
+              <dt>Languages</dt>
+              <dd><ul class="chips"><li>Python</li><li>Java</li><li>Bash</li><li>SQL</li></ul></dd>
+            </div>
+            <div>
+              <dt>Security and compliance</dt>
+              <dd><ul class="chips"><li>RBAC</li><li>Secrets management</li><li>Encryption</li><li>SOC 2</li><li>ISO 27001</li><li>GDPR</li></ul></dd>
+            </div>
+            <div>
+              <dt>Personal and research projects</dt>
+              <dd><ul class="chips"><li>Google Cloud</li><li>Pulumi</li><li>Ray</li></ul></dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
       <section id="featured-app" class="section">
         <div class="container">
-          <p class="kicker">Featured Apps</p>
+          <h2>Apps I built</h2>
           <div class="app-feature-grid">
             <div class="app-highlight card">
-              <h2>PromptForge</h2>
+              <h3>PromptForge</h3>
               <p class="section-intro">
-                Turn rough ideas into precision prompts. Choose a category, enter your prompt, and
-                get tailored clarifying questions, then optimized prompts that get better results
-                from any AI.
+                PromptForge turns a rough idea into a better prompt. You choose a category and enter your prompt, it asks clarifying questions, and then it writes an improved version.
               </p>
-              <ul class="app-feature-list">
-                <li>Category-guided prompt refinement flow</li>
-                <li>Clarifying questions tailored to your intent</li>
-                <li>Optimized prompt outputs for stronger AI responses</li>
-              </ul>
               <div class="cta-row">
                 <a
                   class="btn btn-primary"
@@ -207,23 +258,17 @@
               </div>
             </div>
             <div class="app-highlight card">
-              <h2>AI Skills & Agents</h2>
+              <h3>AI Skills &amp; Agents</h3>
               <p class="section-intro">
-                A browsable web app of 90 AI tools that actually matter — Claude skills, MCP servers,
-                and GitHub repos. Curated from 1,000+ repos and 200+ skills tested. Zero fluff.
+                A directory of 90 AI tools, including Claude skills, MCP servers and GitHub repos, chosen from 1,000+ repos and 200+ skills I tested. You can search it, filter by category and open each tool in one click.
               </p>
-              <ul class="app-feature-list">
-                <li>Search and filter by section — Claude Skills, MCP Servers, GitHub Repos</li>
-                <li>Structured categories — Document & Office, Design & Creative, Dev & Engineering</li>
-                <li>Direct links — One click to GitHub or official sites</li>
-              </ul>
               <div class="cta-row">
                 <a
                   class="btn btn-primary"
                   href="https://aiskills.richolaniyan.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  >Visit AI Skills & Agents</a
+                  >Visit AI Skills &amp; Agents</a
                 >
               </div>
             </div>
@@ -244,10 +289,12 @@
             >
           </div>
           <p class="section-intro">
-            Selected engineering projects across cloud architecture, platform automation, and
-            developer tooling.
+            Open source code from my GitHub. The dates come from GitHub, so they stay current.
           </p>
-          <div id="repo-card" class="card-grid projects-grid" aria-live="polite"></div>
+          <div id="repo-filters" class="filters" role="group" aria-label="Filter projects"></div>
+          <div id="repo-card" class="card-grid projects-grid" aria-live="polite">
+            <p>See the projects on <a href="https://github.com/rolani?tab=repositories">GitHub</a>.</p>
+          </div>
         </div>
       </section>
 
@@ -264,8 +311,7 @@
             >
           </div>
           <p class="section-intro">
-            Selected research contributions in edge computing, IoT synchronization, and distributed
-            systems.
+            Research on edge computing, IoT synchronization and distributed systems.
           </p>
           <div class="publication-metrics">
             <div class="card">
@@ -352,23 +398,36 @@
         </div>
       </section>
 
+      <section id="writing" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Latest posts</h2>
+            <a class="text-link" href="./blog/index.html">View all posts</a>
+          </div>
+          <div id="latest-posts" class="card-grid">
+            <p>Read my posts on the <a href="./blog/index.html">blog</a>.</p>
+          </div>
+        </div>
+      </section>
+
       <section id="contact" class="section">
         <div class="container">
           <h2>Contact</h2>
           <p class="section-intro">
-            Open to platform engineering, infrastructure, and cloud architecture opportunities.
+            I am a Canadian citizen, open to senior AI infrastructure, platform and SRE roles in Canada and the US.
           </p>
           <div class="contact-grid">
             <a class="contact-card" href="mailto:rich.olaniyan@gmail.com">
-              <span aria-hidden="true">✉</span> Email me
+              rich.olaniyan@gmail.com
             </a>
             <a
               class="contact-card"
               href="https://www.linkedin.com/in/richard-olaniyan/"
               target="_blank"
               rel="noopener noreferrer"
-              ><span aria-hidden="true">in</span> LinkedIn profile</a
+              >LinkedIn</a
             >
+            <a class="contact-card" href="https://github.com/rolani" target="_blank" rel="noopener noreferrer">GitHub</a>
           </div>
         </div>
       </section>
@@ -379,102 +438,5 @@
         <a href="./blog/index.html">Blog</a>
       </div>
     </footer>
-    <script>
-      window.__PROJECTS_FALLBACK__ = [
-        {
-          name: "flask-app-fargate",
-          url: "https://github.com/rolani/flask-app-fargate",
-          description:
-            "Production-style deployment pattern for running Flask APIs on ECS Fargate with containerized operations and cloud-native scaling.",
-          category: "Cloud Runtime",
-          tech: "Python, Flask, AWS ECS, Fargate, Docker",
-          date: "2024-11-06",
-        },
-        {
-          name: "dask-ecs-lib",
-          url: "https://github.com/rolani/dask-ecs-lib",
-          description:
-            "Python library to provision Dask clusters on AWS ECS for parallel execution, reducing setup friction for distributed workloads.",
-          category: "Distributed Compute",
-          tech: "Python, Dask, AWS ECS, Fargate",
-          date: "2024-11-11",
-        },
-        {
-          name: "terrakube-eks",
-          url: "https://github.com/rolani/terrakube-eks",
-          description:
-            "Reference setup for running Terrakube on Amazon EKS with infrastructure automation and self-hosted Terraform workflow controls.",
-          category: "Platform Engineering",
-          tech: "Kubernetes, AWS EKS, Terraform, Terrakube",
-          date: "2024-07-01",
-        },
-        {
-          name: "SSOSolution-Keycloak",
-          url: "https://github.com/rolani/SSOSolution-Keycloak",
-          description:
-            "Single sign-on integration pattern using Keycloak to unify access control across internal engineering platforms.",
-          category: "Security",
-          tech: "Python, Keycloak, IAM",
-          date: "2023-10-13",
-        },
-        {
-          name: "AirMachine",
-          url: "https://github.com/rolani/AirMachine",
-          description:
-            "Distributed simulation framework for edge, fog, and cloud deployments in video surveillance scenarios.",
-          category: "Research Infrastructure",
-          tech: "Java, Distributed Systems, Edge/Fog Computing",
-          date: "2018-02-21",
-        },
-        {
-          name: "pulumi-csharp-infra",
-          url: "https://github.com/rolani/pulumi-csharp-infra",
-          description:
-            "Infrastructure-as-code implementation that deploys a C# app stack to AWS EKS with reproducible platform provisioning.",
-          category: "Infrastructure as Code",
-          tech: "C#, Pulumi, Kubernetes, AWS EKS",
-          date: "2023-09-24",
-        },
-      ];
-
-      (function () {
-        const yearNodes = document.querySelectorAll("[data-current-year]");
-        yearNodes.forEach((node) => {
-          node.textContent = String(new Date().getFullYear());
-        });
-
-        const savedTheme = localStorage.getItem("site-theme");
-        if (savedTheme) {
-          document.documentElement.setAttribute("data-theme", savedTheme);
-        }
-
-        const themeToggle = document.getElementById("theme-toggle");
-        if (themeToggle) {
-          themeToggle.addEventListener("click", () => {
-            const current = document.documentElement.getAttribute("data-theme");
-            const next = current === "dark" ? "light" : "dark";
-            document.documentElement.setAttribute("data-theme", next);
-            localStorage.setItem("site-theme", next);
-          });
-        }
-
-        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        if (!reduceMotion && "IntersectionObserver" in window) {
-          const sections = document.querySelectorAll(".section");
-          sections.forEach((section) => section.classList.add("section-reveal"));
-          const observer = new IntersectionObserver(
-            (entries, obs) => {
-              entries.forEach((entry) => {
-                if (!entry.isIntersecting) return;
-                entry.target.classList.add("is-visible");
-                obs.unobserve(entry.target);
-              });
-            },
-            { threshold: 0.12, rootMargin: "0px 0px -6% 0px" }
-          );
-          sections.forEach((section) => observer.observe(section));
-        }
-      })();
-    </script>
   </body>
 </html>

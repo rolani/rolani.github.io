@@ -1,10 +1,9 @@
 ---
 name: portfolio-workflows
 description: >-
-  Updates the Richard Olaniyan static portfolio (www.richolaniyan.com): homepage
-  partials, repos.json projects, blog posts, SEO/meta, asset cache versioning, and
-  S3/CloudFront deploy implications. Use when editing index.html, partials under
-  assets/static/partials/, CSS/JS under assets/static/, repos.json, blog posts,
+  Updates the Richard Olaniyan static portfolio (www.richolaniyan.com): homepage,
+  repos.json projects, blog posts, SEO/meta, asset cache versioning, and
+  S3/CloudFront deploy implications. Use when editing index.html, CSS/JS under assets/static/, repos.json, blog posts,
   sitemap/robots, or GitHub workflow files under .github/workflows/.
 ---
 
@@ -12,8 +11,8 @@ description: >-
 
 ## Content or layout (homepage)
 
-1. Prefer changing **assets/static/partials/** over duplicating markup in **index.html** unless the shell or SEO tags need edits.
-2. After changing **style.css** or **repo.js**, bump **`?v=`** on those `<link>` / `<script>` tags in **index.html** (and elsewhere if duplicated).
+1. Homepage content lives in **index.html**; project cards come from **repos.json**.
+2. After changing **style.css**, **site.js** or **repo.js**, bump **`?v=`** on those `<link>` / `<script>` tags in **index.html** (and elsewhere if duplicated).
 3. If public-facing wording changes, sync **`<title>`**, **meta description**, **og:** / **twitter:** tags, and **JSON-LD** in **index.html** where relevant.
 
 ## Projects list
