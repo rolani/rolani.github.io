@@ -27,6 +27,7 @@ Do **not** dilute voice with unrelated stacks or vague “digital transformation
 
 ## Voice and stance
 
+- **No em dashes** in posts, titles, excerpts or any other site content. Use a comma, a colon, parentheses or a new sentence.
 - **Clear and direct.** Short paragraphs, concrete nouns—services, primitives, workflows—not buzzwords.
 - **Comparisons and scopes** work well when concepts are overloaded (culture vs toolchain vs lifecycle); show *where boundaries sit*.
 - **Trade-offs**, not zealotry. Name costs: operational complexity, lock-in, coupling, reviewer burden, flake risk.

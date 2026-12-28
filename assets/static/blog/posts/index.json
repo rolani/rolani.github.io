@@ -1,5 +1,54 @@
 [
   {
+    "slug": "ai-for-platform-engineering-vs-platform-engineering-for-ai",
+    "title": "AI for platform engineering vs platform engineering for AI",
+    "date": "2026-12-27",
+    "tags": [
+      "platform-engineering",
+      "ai-infrastructure",
+      "llm",
+      "gpu",
+      "kubernetes"
+    ],
+    "excerpt": "One means your platform team uses AI. The other means it builds what AI teams need. Here is how they differ and which to start with."
+  },
+  {
+    "slug": "token-optimization",
+    "title": "Token optimization: where LLM spend goes and how to cut it",
+    "date": "2026-12-27",
+    "tags": [
+      "llm",
+      "cost-optimization",
+      "prompt-caching",
+      "ai-infrastructure"
+    ],
+    "excerpt": "Where the money goes in an LLM bill, with a worked example of prompt caching that cuts the cost of a request by 66%."
+  },
+  {
+    "slug": "how-ai-helps-with-sre",
+    "title": "How AI helps with SRE work",
+    "date": "2026-12-27",
+    "tags": [
+      "sre",
+      "incident-response",
+      "observability",
+      "ai-assisted-operations"
+    ],
+    "excerpt": "How AI can help during and after an incident, from alert context to timelines, and why I'd start with read-only access."
+  },
+  {
+    "slug": "how-ai-helps-with-devops",
+    "title": "How AI helps with DevOps work",
+    "date": "2026-12-27",
+    "tags": [
+      "devops",
+      "ci-cd",
+      "terraform",
+      "ai-assisted-development"
+    ],
+    "excerpt": "Where AI helps with pipelines, Terraform and reviews, what to check in its drafts, and what to keep it away from."
+  },
+  {
     "slug": "basics-of-vibecoding",
     "title": "The basics of VibeCoding",
     "date": "2026-05-03",
@@ -11,7 +60,7 @@
       "engineering-culture",
       "guardrails"
     ],
-    "excerpt": "VibeCoding is fast, iterative AI-assisted building—not a license to skip blast radius. Here is how platform teams should think about speed, verification, and where it breaks down."
+    "excerpt": "VibeCoding is fast, iterative AI-assisted building, not a license to skip blast radius. Here is how platform teams should think about speed, verification, and where it breaks down."
   },
   {
     "slug": "ci-cd-vs-devops",
